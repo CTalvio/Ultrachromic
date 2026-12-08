@@ -286,7 +286,7 @@ If you experience UI lag, micro-stutters, or crashes on low-end Smart TVs (like 
 **IMPORTANT:** Do **not** place this in the server-wide "Dashboard > General > Custom CSS" field, otherwise it will disable visual effects for all your desktop and mobile clients. You must add this line exclusively to the **User Profile Settings** directly on your TV client.
 
 ```css
-@import url('(https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/tv.css)');
+@import url('https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/tv.css');
 ```
 
 <br />
